@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Hello!</title>
+</head>
+<body style="text-align: center; color: #00ff00; background-color: rgb(82, 56, 56);">
+    <img src="pepe.png" alt="Logo">
+    <h1>My test site </h1>
+    <h2>Write something!:</h2>
+    <input style="color: #124e12;" id="finput">
+    <h1 >DO NOT WRITE ANYTHING ELSE</h1>
+      <div style="margin-top: 20px;">
+        <img id="secretImage" src="p." alt="Секрет!" style="display: none; width: 200px; margin: 0 auto;">
+    </div>
+    <script>
+        const inputField = document.getElementById('finput');
+        inputField.addEventListener('input', function(event) {
+            const currentText = event.target.value.toLowerCase();
+            if (currentText === 'pepe') {
+                secretImg.style.display = 'block';                     
+            } else {
+                secretImg.style.display = 'none'; 
+            }
+        });
+
+    </script>
+
+
+
+</body>
